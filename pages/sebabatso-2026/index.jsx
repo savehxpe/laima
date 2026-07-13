@@ -1,5 +1,6 @@
 import dynamic from "next/dynamic";
 import Head from "next/head";
+import { canonicalUrl } from "../../lib/site.mjs";
 import { Navbar } from "../../components/sebabatso-2026/Navbar";
 import { AboutSection } from "../../components/sebabatso-2026/AboutSection";
 import { ShowcaseSection } from "../../components/sebabatso-2026/ShowcaseSection";
@@ -30,15 +31,17 @@ export default function Page() {
           property="og:description"
           content="A WhatsApp-first hyperlocal delivery ecosystem purpose-built for the Mountain Kingdom. Applying for the Sebabatso 2026 cohort."
         />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://laima.ls/sebabatso-2026" />
-        <meta name="twitter:card" content="summary_large_image" />
+                <meta property="og:type" content="website" />
+                <meta property="og:url" content={canonicalUrl("/sebabatso-2026")} />
+                <meta name="robots" content="noindex, nofollow" />
+                <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Laima · Sebabatso / STEAM 2026" />
-        <meta
-          name="twitter:description"
-          content="A WhatsApp-first hyperlocal delivery ecosystem purpose-built for the Mountain Kingdom."
-        />
-      </Head>
+                <meta
+                    name="twitter:description"
+                    content="A WhatsApp-first hyperlocal delivery ecosystem purpose-built for the Mountain Kingdom."
+                />
+                <link rel="canonical" href={canonicalUrl("/sebabatso-2026")} />
+            </Head>
 
       <div className="relative min-h-screen bg-[#0B1A2F] text-white">
         <Navbar />

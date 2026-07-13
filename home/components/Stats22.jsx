@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import React from "react";
 
 export function Stats22() {
@@ -43,11 +44,14 @@ export function Stats22() {
               </h3>
             </div>
           </div>
-          <div className="flex flex-col">
-            <img
+          <div className="relative aspect-[3/2]">
+            <Image
               src="/images/hero-wide.webp"
               alt="Laima delivery captain in action across Maseru"
-              className="aspect-[3/2] size-full object-cover"
+              fill
+              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 60vw"
+              priority
             />
           </div>
         </div>

@@ -23,7 +23,7 @@ export default function App({ Component, pageProps }) {
 
     const reveal = setTimeout(() => {
       setMounted(true);
-    }, 800);
+    }, 400);
 
     return () => {
       clearInterval(interval);

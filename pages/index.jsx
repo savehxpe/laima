@@ -1,5 +1,6 @@
 import Head from "next/head";
 import Page from "../home";
+import { canonicalUrl, CONTACT_EMAIL, WHATSAPP_CHAT, WHATSAPP_NUMBER } from "../lib/site.mjs";
 
 export default function HomePage() {
     return (
@@ -20,7 +21,7 @@ export default function HomePage() {
                     content="Order deliveries, track captains, and move goods across Maseru and beyond — all from WhatsApp."
                 />
                 <meta property="og:type" content="website" />
-                <meta property="og:url" content="https://laima.ls" />
+                <meta property="og:url" content={canonicalUrl("/")} />
                 <meta property="og:image" content="https://laima.ls/images/hero-wide.webp" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Laima · WhatsApp-First Logistics for Lesotho" />
@@ -29,6 +30,7 @@ export default function HomePage() {
                     content="Order deliveries, track captains, and move goods across Maseru and beyond — all from WhatsApp."
                 />
                 <meta name="twitter:image" content="https://laima.ls/images/hero-wide.webp" />
+                <link rel="canonical" href={canonicalUrl("/")} />
             </Head>
             <script
                 type="application/ld+json"
@@ -39,8 +41,8 @@ export default function HomePage() {
                         name: "Laima Logistics",
                         url: "https://laima.ls",
                         logo: "https://laima.ls/laima-star.svg",
-                        email: "team@outworldcreative.com",
-                        telephone: "+26622314567",
+                        email: CONTACT_EMAIL,
+                        telephone: WHATSAPP_NUMBER,
                         description:
                             "WhatsApp-first hyperlocal delivery ecosystem for Lesotho.",
                         address: {
@@ -49,7 +51,7 @@ export default function HomePage() {
                             addressLocality: "Maseru",
                             addressCountry: "LS",
                         },
-                        sameAs: ["https://wa.me/2662231456"],
+                        sameAs: [WHATSAPP_CHAT],
                     }),
                 }}
             />

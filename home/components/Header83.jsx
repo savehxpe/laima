@@ -2,6 +2,7 @@
 
 import { Button } from "@relume_io/relume-ui";
 import { motion, useScroll, useTransform } from "framer-motion";
+import Image from "next/image";
 import React from "react";
 
 const useRelume = () => {
@@ -56,66 +57,93 @@ export function Header83() {
             className="grid size-full auto-cols-fr grid-cols-1 gap-x-4 gap-y-4 md:grid-cols-3"
           >
             <div className="relative hidden md:block">
-              <img
+              <Image
                 src="/images/hero-mosaic-1.webp"
-                alt="Relume placeholder image 1"
-                className="absolute inset-0 size-full object-cover"
+                alt="Laima delivery scene in Maseru"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
             <div className="relative">
-              <img
+              <Image
                 src="/images/hero-mosaic-2.webp"
-                alt="Relume placeholder image 2"
-                className="absolute inset-0 size-full object-cover"
+                alt="Laima Captain on a motorbike"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
             <div className="relative hidden md:block">
-              <img
+              <Image
                 src="/images/hero-mosaic-3.webp"
-                alt="Relume placeholder image 3"
-                className="absolute inset-0 size-full object-cover"
+                alt="Packages ready for delivery"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
             <div className="relative hidden md:block">
-              <img
+              <Image
                 src="/images/hero-mosaic-4.webp"
-                alt="Relume placeholder image 4"
-                className="absolute inset-0 size-full object-cover"
+                alt="Laima logistics coordination"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
             <div className="relative">
-              <img
+              <Image
                 src="/images/hero-mosaic-5.webp"
-                alt="Relume placeholder image 5"
-                className="absolute inset-0 size-full object-cover"
+                alt="A Laima trader receiving a delivery"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
             <div className="relative hidden md:block">
-              <img
+              <Image
                 src="/images/hero-mosaic-6.webp"
-                alt="Relume placeholder image 6"
-                className="absolute inset-0 size-full object-cover"
+                alt="Mountain roads around Maseru"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
             <div className="relative hidden md:block">
-              <img
+              <Image
                 src="/images/hero-mosaic-7.webp"
-                alt="Relume placeholder image 7"
-                className="absolute inset-0 size-full object-cover"
+                alt="Laima eco-friendly packaging"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
             <div className="relative">
-              <img
+              <Image
                 src="/images/hero-mosaic-8.webp"
-                alt="Relume placeholder image 8"
-                className="absolute inset-0 size-full object-cover"
+                alt="Laima Captain navigating the city"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
             <div className="relative hidden md:block">
-              <img
+              <Image
                 src="/images/hero-mosaic-9.webp"
-                alt="Relume placeholder image 9"
-                className="absolute inset-0 size-full object-cover"
+                alt="Community commerce in Lesotho"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 33vw"
+                priority
               />
             </div>
           </motion.div>

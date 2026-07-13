@@ -3,6 +3,7 @@
 import Link from "next/link";
 import React from "react";
 import { BiLogoWhatsapp } from "react-icons/bi";
+import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_CHAT } from "../lib/site.mjs";
 
 const COLS = [
   {
@@ -28,7 +29,7 @@ const COLS = [
     links: [
       { href: "/", label: "About" },
       { href: "/services", label: "Coverage" },
-      { href: "https://wa.me/2662231456", label: "Contact" },
+      { href: WHATSAPP_CHAT, label: "Contact" },
       { href: "/", label: "Press" },
     ],
   },
@@ -59,23 +60,24 @@ export function SiteFooter() {
               </p>
               <p className="mt-2 text-sm">Kingsway · Maseru · Lesotho</p>
               <a
-                href="tel:+26622314567"
+                href={`tel:${PHONE_DISPLAY.replace(/\s/g, "")}`}
                 className="mt-1 block text-sm text-white/80 hover:text-[#F5C454]"
               >
-                +266 2231 4567
+                {PHONE_DISPLAY}
               </a>
               <a
-                href="mailto:team@outworldcreative.com"
+                href={`mailto:${CONTACT_EMAIL}`}
                 className="mt-1 block text-sm text-white/80 hover:text-[#F5C454]"
               >
-                team@outworldcreative.com
+                {CONTACT_EMAIL}
               </a>
             </div>
             <div className="mt-6 flex items-center gap-3">
               <a
-                href="https://wa.me/2662231456"
+                href={WHATSAPP_CHAT}
                 target="_blank"
                 rel="noreferrer"
+                aria-label="Chat with us on WhatsApp"
                 className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-white/70 transition-colors hover:border-[#F5C454] hover:text-[#F5C454]"
               >
                 <BiLogoWhatsapp className="h-4 w-4" />

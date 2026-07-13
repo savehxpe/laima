@@ -42,12 +42,12 @@ export function Navbar() {
           </a>
         </nav>
 
-        <a
+        <Link
           href="/"
           className="hidden text-xs font-medium uppercase tracking-wider text-white/40 transition-colors hover:text-white/70 md:block"
         >
           Back to Laima
-        </a>
+        </Link>
 
         <a
           href="https://go.undp.org/THv"

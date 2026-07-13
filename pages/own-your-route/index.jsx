@@ -1,5 +1,6 @@
 import Head from "next/head";
 import Page from "../../own-your-route";
+import { canonicalUrl } from "../../lib/site.mjs";
 
 export default function OwnYourRoutePage() {
     return (
@@ -20,7 +21,7 @@ export default function OwnYourRoutePage() {
                     content="Earn on your own terms. Flexible delivery work across Maseru with training, kit, and earnings paid to your Laima Vault."
                 />
                 <meta property="og:type" content="website" />
-                <meta property="og:url" content="https://laima.ls/own-your-route" />
+                <meta property="og:url" content={canonicalUrl("/own-your-route")} />
                 <meta property="og:image" content="https://laima.ls/images/star-rider-fast.webp" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Own Your Route · Laima" />
@@ -28,6 +29,7 @@ export default function OwnYourRoutePage() {
                     name="twitter:description"
                     content="Earn on your own terms. Flexible delivery work across Maseru."
                 />
+                <link rel="canonical" href={canonicalUrl("/own-your-route")} />
             </Head>
             <Page />
         </>

@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useRouter } from "next/router";
 import React, { useState } from "react";
 import { RxChevronDown } from "react-icons/rx";
+import { WHATSAPP_CHAT } from "../lib/site.mjs";
 
 const NAV = [
   { href: "/services", label: "Services" },
@@ -56,7 +57,7 @@ export function SiteNavbar() {
 
         <div className="hidden items-center gap-3 lg:flex">
           <a
-            href="https://wa.me/2662231456"
+            href={WHATSAPP_CHAT}
             target="_blank"
             rel="noreferrer"
             onClick={() => {
@@ -91,6 +92,8 @@ export function SiteNavbar() {
 
         <button
           aria-label="Toggle menu"
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-menu"
           className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 lg:hidden"
           onClick={() => setMobileOpen((p) => !p)}
         >
@@ -103,6 +106,7 @@ export function SiteNavbar() {
       <AnimatePresence>
         {mobileOpen && isMobile && (
           <motion.div
+            id="mobile-menu"
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}

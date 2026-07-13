@@ -1,5 +1,6 @@
 import Head from "next/head";
 import Page from "../../services";
+import { canonicalUrl } from "../../lib/site.mjs";
 
 export default function ServicesPage() {
     return (
@@ -20,7 +21,7 @@ export default function ServicesPage() {
                     content="Same-day delivery across Maseru, cross-border shipping to South Africa, and WhatsApp-first logistics for businesses."
                 />
                 <meta property="og:type" content="website" />
-                <meta property="og:url" content="https://laima.ls/services" />
+                <meta property="og:url" content={canonicalUrl("/services")} />
                 <meta property="og:image" content="https://laima.ls/images/hero-wide.webp" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Services · Laima" />
@@ -28,6 +29,7 @@ export default function ServicesPage() {
                     name="twitter:description"
                     content="Same-day delivery across Maseru, cross-border shipping to South Africa, and WhatsApp-first logistics."
                 />
+                <link rel="canonical" href={canonicalUrl("/services")} />
             </Head>
             <Page />
         </>
